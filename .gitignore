@@ -1,0 +1,10 @@
+
+# Image folder
+16k_images/
+
+# Pickle files and folder
+pickels/
+*.pkl
+
+# Large JSON file
+tops_fashion.json
